@@ -1,88 +1,85 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F2027,50:203A43,100:2C5364&text=Pranjal%20Dubey&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20|%20AI%20Enthusiast%20|%20CSE%20Student&descAlignY=58"/>
+# Pranjal Dubey
 
-<br/>
+**Full-Stack & AI Engineering · Backend Systems · Applied Machine Learning**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2C5364&center=true&vCenter=true&width=600&lines=Backend+%26+Full-Stack+Developer;Building+with+Java+%2B+Spring+Boot;Exploring+AI+Engineering;Always+Shipping+Something+New" alt="Typing SVG" />
+Computer Science undergraduate at Sitare University, Lucknow, India · B.Tech 2028
 
-<br/><br/>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-pranjaldubey.vercel.app-4b694f?style=for-the-badge&logo=vercel&logoColor=white)](https://pranjaldubey.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranjal-dubey-51a907327/)
 
-[![GitHub followers](https://img.shields.io/github/followers/Iampranjaldubey?label=Follow&style=social)](https://github.com/Iampranjaldubey)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranjal-dubey-51a907327/)
-[![Profile Views](https://komarev.com/ghpvc/?username=Iampranjaldubey&color=2C5364&style=flat)](https://github.com/Iampranjaldubey)
-
-</div>
-
-<br/>
-
-## 👋 About Me
-
-- 🎓 CSE Student at **Sitare University**
-- 💻 Backend & Full-Stack Developer, currently deep in **Spring Boot** and **System Design**
-- 🚀 Exploring **AI Engineering** and building production-grade projects
-- 🌱 Always learning, always shipping
-
-<br/>
-
-<img align="right" alt="Coding" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-
-## 🛠️ Tech Stack
-
-**Languages & Frameworks**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-
-**Database & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-<br clear="right"/>
-
-## 🎯 Current Goals
-
-- 🏗️ Build production-grade, portfolio-worthy projects
-- 📚 Master backend engineering & system design fundamentals
-- 🤖 Explore and ship AI-powered applications
-- 💼 Prepare for placements — 3rd year at Sitare University
-
-<br/>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Iampranjaldubey&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iampranjaldubey&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com?user=Iampranjaldubey&theme=tokyonight&hide_border=true" />
+Open to internships and software engineering opportunities.
 
 </div>
 
-## 🏆 Trophies
+---
 
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Iampranjaldubey&theme=tokyonight&no-frame=true&row=1&column=6" />
-</div>
+## About me
 
-<br/>
+I build practical software systems, from reliable backend services to AI-powered applications and offline-first products. I am particularly interested in system design, data integrity, distributed workflows and reproducible machine learning.
 
-## 🌐 Connect With Me
+- **Software engineering:** backend APIs, authentication, concurrency, databases and testing.
+- **AI engineering:** retrieval-augmented generation, asynchronous evaluation pipelines and instructor-controlled feedback.
+- **Applied ML:** parameter-efficient LLM fine-tuning, experimentation and evaluation.
 
-<div align="center">
+## Featured work
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Iampranjaldubey)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranjal-dubey-51a907327/)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://pranjaldubey.vercel.app/projects/1erp/"><img src="https://raw.githubusercontent.com/Iampranjaldubey/Portfolio/main/public/images/1erp.jpg" width="100%" alt="1ERP product landing page"></a>
+<h3><a href="https://github.com/Iampranjaldubey/BunkarOS">1ERP / BunkarOS</a></h3>
+Offline-first ERP for small manufacturers, covering attendance, wages, raw materials and orders.
 
-</div>
+<br><br>
+<b>React · TypeScript · Node.js · PostgreSQL</b>
+<br><br>
+Offline synchronization · Tenant isolation · 3 supported languages
+<br><br>
+<a href="https://pranjaldubey.vercel.app/projects/1erp/">Case study</a> · <a href="https://github.com/Iampranjaldubey/BunkarOS">Source</a> · <a href="https://1erp.solutions/">Website</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://pranjaldubey.vercel.app/projects/gradeai/"><img src="https://raw.githubusercontent.com/Iampranjaldubey/Portfolio/main/public/images/gradeai.png" width="100%" alt="GradeAI evaluation review interface"></a>
+<h3><a href="https://github.com/Iampranjaldubey/Grade.AI">GradeAI</a></h3>
+RAG-powered academic assessment with rubric validation, grounded feedback and professor review.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2C5364,50:203A43,100:0F2027"/>
+<br><br>
+<b>Python · FastAPI · React · Celery · ChromaDB</b>
+<br><br>
+164 documented backend tests · 80% CI coverage gate
+<br><br>
+<a href="https://pranjaldubey.vercel.app/projects/gradeai/">Case study</a> · <a href="https://github.com/Iampranjaldubey/Grade.AI">Source</a>
+</td>
+</tr>
+</table>
+
+### More projects
+
+| Project | Engineering focus | Explore |
+| :--- | :--- | :--- |
+| **Hindi QLoRA** | 4-bit instruction tuning of Qwen2.5-1.5B for Hindi; 9 experimental runs and 150 held-out prompts in a team research project. | [Repository](https://github.com/Iampranjaldubey/Hindi-QLoRA-Instruct) · [Case study](https://pranjaldubey.vercel.app/projects/hindi-qlora/) |
+| **LibraFlow** | Concurrency-safe library circulation, optimistic locking, secure sessions and automated database tests. | [Repository](https://github.com/Iampranjaldubey/LibraFlow) · [Case study](https://pranjaldubey.vercel.app/projects/libraflow/) |
+| **PresenSync** | Attendance verification using rotating signed QR codes, geofencing and face descriptors. | [Repository](https://github.com/Iampranjaldubey/Presen_Sync) · [Case study](https://pranjaldubey.vercel.app/projects/presensync/) |
+| **RealGrowth** | Reproducible economic-data ETL and analytics across 218 countries with transparent data-quality flags. | [Repository](https://github.com/Iampranjaldubey/RealGrowth) · [Case study](https://pranjaldubey.vercel.app/projects/realgrowth/) |
+
+Project metrics and technical details are documented in the linked repositories and case studies.
+
+## Technology stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Python · Java · TypeScript · JavaScript · SQL · C |
+| **Frontend** | React · Next.js · Tailwind CSS |
+| **Backend** | FastAPI · Spring Boot · Node.js · REST APIs · Celery |
+| **Data** | PostgreSQL · MySQL · Redis · SQLite |
+| **AI & ML** | PyTorch · Hugging Face · Transformers · QLoRA / PEFT · RAG · ChromaDB |
+| **Infrastructure & testing** | Docker · GitHub Actions · Linux · pytest · JUnit · Playwright |
+
+## Connect
+
+- [Portfolio and engineering case studies](https://pranjaldubey.vercel.app/)
+- [Resume](https://pranjaldubey.vercel.app/resume/)
+- [LinkedIn](https://www.linkedin.com/in/pranjal-dubey-51a907327/)
+- [Portfolio source code](https://github.com/Iampranjaldubey/Portfolio)
+
